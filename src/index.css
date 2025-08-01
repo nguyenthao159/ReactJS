@@ -1,0 +1,6 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+.link-item{
+    @apply inline-block py-1 px-2 hover:bg-red-300 cursor-pointer
+}
